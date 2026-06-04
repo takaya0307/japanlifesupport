@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Japan Life Support | Job Hunting & Housing for Foreign Students & Working Holiday</title>
+  <meta name="description" content="Japan Life Support helps foreign students and working holiday visa holders settle into Japan. We offer English support for job hunting, housing, resume writing, and daily life — all online." />
+  <meta name="keywords" content="Japan working holiday support, foreign student Japan, job hunting Japan English, housing Japan foreigner, working holiday Japan, life support Japan, Japan relocation English" />
+  <meta name="author" content="Japan Life Support" />
+  <meta property="og:title" content="Japan Life Support | Job Hunting & Housing for Foreign Students" />
+  <meta property="og:description" content="English support for job hunting, housing, and daily life in Japan. For foreign students and working holiday visa holders." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="logo.svg" />
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; color: #1a1a1a; background: #fff; }
+
+    /* NAV */
+    nav { display: flex; justify-content: space-between; align-items: center; padding: 1.25rem 2rem; border-bottom: 1px solid #e5e5e5; }
+    .logo { font-size: 18px; font-weight: 600; color: #0F6E56; }
+    .nav-cta { background: #0F6E56; color: #fff; padding: 10px 20px; border-radius: 8px; text-decoration: none; font-size: 14px; font-weight: 500; }
+    .nav-cta:hover { background: #0a5542; }
+
+    /* HERO */
+    .hero { background: #0F6E56; color: #fff; text-align: center; padding: 5rem 2rem; }
+    .hero h1 { font-size: 42px; font-weight: 700; line-height: 1.2; margin-bottom: 1.25rem; }
+    .hero p { font-size: 18px; color: #9FE1CB; max-width: 560px; margin: 0 auto 2rem; line-height: 1.6; }
+    .hero-cta { display: inline-block; background: #fff; color: #0F6E56; padding: 14px 32px; border-radius: 8px; font-size: 16px; font-weight: 600; text-decoration: none; margin-bottom: 1.5rem; }
+    .hero-cta:hover { background: #E1F5EE; }
+    .hero-note { font-size: 13px; color: #9FE1CB; margin-top: 0; }
+
+    /* PAIN POINTS */
+    .section { padding: 4rem 2rem; max-width: 1200px; margin: 0 auto; }
+    .section-title { font-size: 28px; font-weight: 700; text-align: center; margin-bottom: 0.5rem; }
+    .section-subtitle { font-size: 16px; color: #666; text-align: center; margin-bottom: 2.5rem; }
+    .pain-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
+    .pain-card { background: #F5F5F5; border-radius: 10px; padding: 1.25rem; font-size: 15px; color: #333; line-height: 1.5; }
+    .pain-card span { font-size: 24px; display: block; margin-bottom: 0.5rem; }
+
+    /* SERVICES */
+    .services-bg { background: #F0FAF6; padding: 4rem 2rem; }
+    .services-inner { max-width: 1200px; margin: 0 auto; }
+    .service-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 320px)); gap: 1.25rem; justify-content: center; }
+    .service-card { background: #fff; border: 1px solid #C8EDE2; border-radius: 12px; padding: 1.5rem; }
+    .service-card h3 { font-size: 17px; font-weight: 600; color: #0F6E56; margin-bottom: 0.5rem; }
+    .service-card p { font-size: 14px; color: #555; line-height: 1.6; margin-bottom: 1rem; }
+    .price-tag { font-size: 18px; font-weight: 700; color: #0F6E56; }
+    .price-note { font-size: 12px; color: #888; margin-left: 4px; }
+
+    /* WHY US */
+    .why-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 280px)); gap: 1.25rem; justify-content: center; }
+    .why-card { text-align: center; padding: 1.5rem 1rem; }
+    .why-icon { font-size: 36px; margin-bottom: 0.75rem; }
+    .why-card h4 { font-size: 15px; font-weight: 600; margin-bottom: 0.4rem; }
+    .why-card p { font-size: 14px; color: #666; line-height: 1.5; }
+
+    /* FLOW */
+    .flow-bg { background: #F0FAF6; padding: 4rem 2rem; }
+    .flow-inner { max-width: 900px; margin: 0 auto; }
+    .flow-steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 1rem; }
+    .flow-step { text-align: center; padding: 1.25rem; }
+    .step-num { width: 40px; height: 40px; background: #0F6E56; color: #fff; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 16px; margin: 0 auto 0.75rem; }
+    .flow-step h4 { font-size: 14px; font-weight: 600; margin-bottom: 0.4rem; }
+    .flow-step p { font-size: 13px; color: #666; line-height: 1.5; }
+
+    /* CTA */
+    .cta-section { text-align: center; padding: 5rem 2rem; background: #0F6E56; color: #fff; }
+    .cta-section h2 { font-size: 32px; font-weight: 700; margin-bottom: 1rem; }
+    .cta-section p { font-size: 16px; color: #9FE1CB; margin-bottom: 2rem; }
+    .cta-btn { display: inline-block; background: #fff; color: #0F6E56; padding: 14px 36px; border-radius: 8px; font-size: 16px; font-weight: 600; text-decoration: none; }
+    .cta-btn:hover { background: #E1F5EE; }
+    .cta-note { font-size: 13px; color: #9FE1CB; margin-top: 1rem; }
+
+    /* FOOTER */
+    footer { text-align: center; padding: 2rem; font-size: 13px; color: #999; border-top: 1px solid #e5e5e5; }
+
+    /* DIVIDER */
+    .divider { border: none; border-top: 1px solid #e5e5e5; }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <div class="logo" style="display: flex; align-items: center; gap: 10px;">
+      <img src="logo.svg" alt="Japan Life Support" style="width: 36px; height: 36px;" />
+      Japan Life Support
+    </div>
+    <a href="#contact" class="nav-cta">Contact us on LINE</a>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h1>Starting Life in Japan?<br>We've Got You Covered.</h1>
+    <p>English support for job hunting, housing, and daily life in Japan — for foreign students and working holiday visa holders.</p>
+    <a href="#contact" class="hero-cta">Message us on LINE</a>
+  </section>
+
+  <!-- PAIN POINTS -->
+  <section class="section">
+    <h2 class="section-title">Sound familiar?</h2>
+    <p class="section-subtitle">Starting life in Japan can be overwhelming — especially without Japanese.</p>
+    <div class="pain-grid">
+      <div class="pain-card"><span>🔍</span>Not sure how to find a job without fluent Japanese</div>
+      <div class="pain-card"><span>🏠</span>Confused about how to find accommodation</div>
+      <div class="pain-card"><span>📄</span>Lost with paperwork and procedures</div>
+      <div class="pain-card"><span>❓</span>Don't know where to start</div>
+    </div>
+  </section>
+
+  <hr class="divider" />
+
+  <!-- SERVICES -->
+  <section class="services-bg" id="services">
+    <div class="services-inner">
+      <h2 class="section-title">Our services</h2>
+      <p class="section-subtitle">Simple, affordable support for life in Japan.</p>
+      <div style="text-align: center; margin-bottom: 1.5rem;">
+        <span style="background: #0F6E56; color: white; font-size: 13px; font-weight: 600; padding: 6px 16px; border-radius: 20px;">🎉 Early Bird — First 10 customers get 50% off</span>
+      </div>
+      <div class="service-cards">
+        <div class="service-card">
+          <h3>Job Hunting + Resume Support</h3>
+          <p>We help you find job opportunities in English, support your resume, and prepare you for interviews.</p>
+          <div style="display: flex; align-items: baseline; gap: 8px;">
+            <span style="font-size: 15px; color: #aaa; text-decoration: line-through;">$150</span>
+            <span class="price-tag">$75</span><span class="price-note">one-time</span>
+          </div>
+        </div>
+        <div class="service-card">
+          <h3>Housing Support</h3>
+          <p>We help you find the right accommodation in Japan — share houses, apartments, and more. All online.</p>
+          <div style="display: flex; align-items: baseline; gap: 8px;">
+            <span style="font-size: 15px; color: #aaa; text-decoration: line-through;">$200</span>
+            <span class="price-tag">$100</span><span class="price-note">one-time</span>
+          </div>
+          <p style="font-size: 12px; color: #888; margin-top: 0.5rem;">In-person support available for +$100</p>
+        </div>
+        <div class="service-card">
+          <h3>Bank Account Setup</h3>
+          <p>We guide you through opening a Japanese bank account step by step, fully online.</p>
+          <div style="display: flex; align-items: baseline; gap: 8px;">
+            <span style="font-size: 15px; color: #aaa; text-decoration: line-through;">$80</span>
+            <span class="price-tag">$40</span><span class="price-note">one-time</span>
+          </div>
+          <p style="font-size: 12px; color: #888; margin-top: 0.5rem;">In-person support available for +$100</p>
+        </div>
+      </div>
+      <p style="text-align: center; margin-top: 1.5rem; font-size: 14px; color: #555;">General questions & consultations are always <strong>free</strong> via LINE.</p>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section">
+    <h2 class="section-title">About me</h2>
+    <p class="section-subtitle">Hi, I'm Takaya — your guide to life in Japan.</p>
+    <div style="display: flex; align-items: center; gap: 3rem; margin-top: 2rem; flex-wrap: wrap;">
+      <img src="profile.jpg" alt="Japan Life Support founder — English support for foreign students and working holiday visa holders in Japan" style="width: 240px; height: 280px; object-fit: cover; border-radius: 16px; flex-shrink: 0;" />
+      <div style="flex: 1; min-width: 260px;">
+        <p style="font-size: 16px; color: #444; line-height: 1.8; margin-bottom: 1rem;">I'm a Japanese native who has lived in Canada and Australia for a year each, and spent years backpacking across the world. I know firsthand what it feels like to arrive in a new country — excited, but overwhelmed.</p>
+        <p style="font-size: 16px; color: #444; line-height: 1.8; margin-bottom: 1rem;">That's exactly why I started this service. I want to make your first steps in Japan as smooth and stress-free as possible — so you can focus on enjoying your adventure.</p>
+        <p style="font-size: 16px; color: #444; line-height: 1.8;">Based in Tokyo. Fluent in Japanese and English. Always happy to help.</p>
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider" />
+
+  <!-- WHY US -->
+  <section class="section">
+    <h2 class="section-title">Why choose us?</h2>
+    <p class="section-subtitle">We make settling into Japan simple and stress-free.</p>
+    <div class="why-grid">
+      <div class="why-card">
+        <div class="why-icon">🇬🇧</div>
+        <h4>Full English support</h4>
+        <p>No Japanese required. We handle everything in English.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">⚡</div>
+        <h4>One-stop service</h4>
+        <p>Jobs, housing, and daily life — covered in one place.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">💴</div>
+        <h4>Affordable pricing</h4>
+        <p>Transparent, flat fees. No hidden costs or surprises.</p>
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider" />
+
+  <!-- HOW IT WORKS -->
+  <section class="flow-bg">
+    <div class="flow-inner">
+      <h2 class="section-title">How it works</h2>
+      <p class="section-subtitle">Get started in 4 simple steps.</p>
+      <div class="flow-steps">
+        <div class="flow-step">
+          <div class="step-num">1</div>
+          <h4>Message us on LINE</h4>
+          <p>Add us on LINE and send us a message — no commitment required.</p>
+        </div>
+        <div class="flow-step">
+          <div class="step-num">2</div>
+          <h4>Tell us your needs</h4>
+          <p>We'll chat and recommend the right services for you.</p>
+        </div>
+        <div class="flow-step">
+          <div class="step-num">3</div>
+          <h4>Receive your support</h4>
+          <p>We guide you step by step, online or in person.</p>
+        </div>
+        <div class="flow-step">
+          <div class="step-num">4</div>
+          <h4>Start your life in Japan</h4>
+          <p>With confidence and a solid foundation.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section" id="contact">
+    <h2>Ready to get started?</h2>
+    <p>Add us on LINE and send a message — we'll get back to you as soon as possible.</p>
+
+    <div style="background: rgba(255,255,255,0.1); border-radius: 12px; padding: 1.25rem 2rem; max-width: 600px; margin: 1.5rem auto 0; text-align: left;">
+      <p style="color: #fff; font-size: 15px; font-weight: 600; margin-bottom: 0.5rem;">💬 What is LINE?</p>
+      <p style="color: #9FE1CB; font-size: 14px; line-height: 1.7; margin: 0;">LINE is Japan's version of WhatsApp. While WhatsApp is popular worldwide, almost everyone in Japan uses LINE instead. If you're planning to come to Japan, we highly recommend downloading it before you arrive — you'll need it for daily life anyway!</p>
+    </div>
+
+    <div style="display: flex; justify-content: center; gap: 4rem; margin-top: 2.5rem; flex-wrap: wrap; align-items: flex-start;">
+      <div style="text-align: center;">
+        <p style="color: #fff; font-size: 15px; font-weight: 600; margin-bottom: 1rem;">New to LINE? Download it first</p>
+        <img src="qr_line_download.png" alt="Download LINE" style="width: 160px; height: 160px; border-radius: 12px; background: white; padding: 8px;" />
+        <p style="color: #9FE1CB; font-size: 13px; margin-top: 0.75rem;">Scan to download LINE</p>
+      </div>
+      <div style="text-align: center;">
+        <p style="color: #fff; font-size: 15px; font-weight: 600; margin-bottom: 1rem;">Already have LINE? Add us here</p>
+        <img src="qr_line_add.png" alt="Add on LINE" style="width: 160px; height: 160px; border-radius: 12px; background: white; padding: 8px;" />
+        <p style="color: #9FE1CB; font-size: 13px; margin-top: 0.75rem;">Scan to add us on LINE</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 Japan Life Support. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>

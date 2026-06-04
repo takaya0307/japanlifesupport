@@ -1,0 +1,6 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="100" cy="100" r="100" fill="#0F6E56"/>
+  <text x="100" y="93" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="52" font-weight="700" fill="white">JLS</text>
+  <text x="100" y="118" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="18" fill="#9FE1CB" letter-spacing="3">JAPAN LIFE</text>
+  <text x="100" y="138" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="18" fill="#9FE1CB" letter-spacing="3">SUPPORT</text>
+</svg>
